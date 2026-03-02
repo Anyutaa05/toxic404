@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Підтримка вже дзвонить</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top-menu">
+    <a href="#">Catalog</a>
+    <a href="#">About</a>
+    <a href="#">Delivery</a>
+    <a href="#">Contacts</a>
+</nav>
+
+    <p class="text">У вас проблеми? Підтримка вже дзвонить</p>
+
+    <div class="error-container">
+        <span class="digit">4</span>
+
+        <div class="video-wrapper">
+            <video id="myVideo" loop playsinline>
+                <source src="copy_96B7821E-3422-482F-9C54-72383AB04C18.MOV" type="video/mp4">
+                Ваш браузер не підтримує відео.
+            </video>
+        </div>
+
+        <span class="digit">4</span>
+    </div>
+
+    <button id="playBtn" onclick="startVideo()">УВІМКНУТИ ПІДТРИМКУ</button>
+
+    <script>
+    function startVideo() {
+        const video = document.getElementById("myVideo");
+        const btn = document.getElementById("playBtn");
+
+        video.muted = false;
+        video.play();
+
+        btn.style.opacity = "0";
+        setTimeout(() => btn.style.display = "none", 500);
+    }
+    </script>
+
+</body>
+</html>
